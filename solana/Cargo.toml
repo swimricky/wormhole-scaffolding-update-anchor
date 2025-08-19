@@ -14,9 +14,9 @@ codegen-units = 1
 
 [workspace.dependencies]
 wormhole-io = "0.1"
-anchor-lang = { version = "0.31.0", features = [
+anchor-lang = { version = "0.31.1", features = [
     "init-if-needed",
 ] }
-anchor-spl = { version = "0.31.0", features = [
+anchor-spl = { version = "0.31.1", features = [
     "metadata",
 ] }
