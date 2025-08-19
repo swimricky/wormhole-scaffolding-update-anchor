@@ -1,5 +1,6 @@
 [features]
 seeds = false
+resolution = true
 skip-lint = false
 
 [workspace]
@@ -39,3 +40,7 @@ address = "worm2ZoG2kUd4vFXhvjh93UUH596ayRfgQ2MgjNMTth"
 ### Wormhole Token Bridge
 [[test.validator.clone]]
 address = "wormDTUJ6AWPNvk59vGQbDvGJmqbDTdgWgAqcLBCgUb"
+
+## [Ricky] mods
+[toolchain]
+anchor_version = "0.31.1"
